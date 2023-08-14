@@ -13,6 +13,8 @@ gpg --output packages/bleux-ubuntu-repository/bleux-ubuntu-archive-keyring.gpg -
 ```
 
 ## Building
+It will also build the packages as needed.
+
 ```shell
 cd repository/
 ./build
