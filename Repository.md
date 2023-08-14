@@ -5,7 +5,7 @@ bleUX OS's repository is used to provide packages and metapackages essential to 
 gpg --full-generate-key
 ```
 
-Select `RSA (sign only)`, `key does not expire`, fill in your data and enter a passphrase.
+Select `RSA (sign only)`, enter `4096`, select `key does not expire`, confirm, fill in your data, confirm and enter a passphrase.
 
 ### Exporting keyring
 ```shell
