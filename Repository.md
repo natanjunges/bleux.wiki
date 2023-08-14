@@ -9,7 +9,7 @@ Select `RSA (sign only)`, `key does not expire`, fill in your data and enter a p
 
 ### Exporting keyring
 ```shell
-gpg --output bleux-ubuntu-archive-keyring.gpg --export <keyring>
+gpg --output packages/bleux-ubuntu-repository/bleux-ubuntu-archive-keyring.gpg --export <keyring>
 ```
 
 ## Building
