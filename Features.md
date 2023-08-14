@@ -17,6 +17,7 @@ As much as `snap` works really well in server environments, its support in deskt
 | `snap`    | <ul><li>- [ ] </li></ul> | `sudo snap-add`    | `sudo snap-remove`    |
 
 ## Audio/media server
+`pulseaudio` is the general purpose audio server developed by the Freedesktop project. As such, its support is limited to more demanding use cases, such as professional sound producing, where a real-time, low-latency system is required.
 
 | Feature      | Enabled by default       | Command to enable     | Command to disable       |
 |:-------------|:------------------------:|:----------------------|:-------------------------|
