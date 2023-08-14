@@ -1,4 +1,4 @@
-The customizations made to bleUX OS are abstracted as features, which can be independently enabled/disabled at users' need. The `bleux-ubuntu-features` package contains all scripts to enable/disable them. At install, the system comes with a set of features enabled by default, and the rest are disabled by default.
+The customizations made to bleUX OS are abstracted as features, which can be independently enabled/disabled at users' need. The `bleux-features` package contains all scripts to enable/disable them. At install, the system comes with a set of features enabled by default, and the rest are disabled by default.
 
 ## `libapt-pkg` user-facing frontend
 The standard frontend experience provided by `apt` can be too low-level and hard to understand. `nala` provides a more user-friendly alternative, as well as more advanced features that make package managing both powerful and easy.
