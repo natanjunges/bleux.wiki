@@ -22,7 +22,7 @@ The available targets are:
 
 | Target   | Description                                              |
 |----------|----------------------------------------------------------|
-| all      | Builds everything                                        |
+| all      | Builds all packages and index files                      |
 | packages | Only builds all packages and copy them to the repository |
 | indexes  | Only builds index files                                  |
 
