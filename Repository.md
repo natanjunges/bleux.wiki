@@ -1,4 +1,4 @@
-bleUX OS's repository is used to provide packages and metapackages essential to its proper functioning, helping ensure proper upgrades. It is bootstrapped by the `bleux-repository` package, and is currently hosted by GitHub Releases.
+bleUX's repository is used to provide packages and metapackages essential to its proper functioning, helping ensure proper upgrades. It is bootstrapped by the `bleux-repository` package, and is currently hosted by GitHub Releases.
 
 ## Generating keyring
 ```shell
