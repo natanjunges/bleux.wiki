@@ -13,11 +13,17 @@ gpg --output packages/bleux-repository/bleux-archive-keyring.gpg --export <keyri
 ```
 
 ## Building
-It will also build the packages as needed.
-
 ```shell
 cd repository/
-./build
+./build <target>
 ```
+
+The available targets are:
+
+| Target   | Description                                              |
+|----------|----------------------------------------------------------|
+| all      | Builds everything                                        |
+| packages | Only builds all packages and copy them to the repository |
+| indexes  | Only builds index files                                  |
 
 Then upload the `*.deb` files, `InRelease`, `Packages` and `Packages.xz` to a web server.
