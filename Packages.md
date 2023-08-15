@@ -5,12 +5,12 @@ To build all packages:
 
 ```shell
 cd packages/
-./build
+./build <target>
 ```
 
-To build a specific package:
+The available targets are:
 
-```shell
-cd packages/
-./build <package>
-```
+| Target          | Description                    |
+|-----------------|--------------------------------|
+| all             | Builds all packages            |
+| &lt;package&gt; | Only builds a specific package |
