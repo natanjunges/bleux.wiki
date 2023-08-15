@@ -19,3 +19,5 @@ It will also build the packages as needed.
 cd repository/
 ./build
 ```
+
+Then upload the `*.deb` files, `InRelease`, `Packages` and `Packages.xz` to a web server.
