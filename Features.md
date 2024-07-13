@@ -80,3 +80,31 @@ As much as `snap` works really well in embedded environments, its support in des
 | `snap snap-store` | <ul><li>- [ ] </li></ul> | `sudo feature add snap snap-store` | `sudo feature remove snap snap-store` |
 
 ## Replace non-GNOME apps with flatpaks
+
+### Firefox
+
+| Feature           | Enabled by default       | Command to enable                  | Command to disable                    |
+|:------------------|:------------------------:|:-----------------------------------|:--------------------------------------|
+| `flatpak firefox` | <ul><li>- [x] </li></ul> | `sudo feature add flatpak firefox` | `sudo feature remove flatpak firefox` |
+| `snap firefox`    | <ul><li>- [ ] </li></ul> | `sudo feature add snap firefox`    | `sudo feature remove snap firefox`    |
+
+### LibreOffice
+
+| Feature               | Enabled by default       | Command to enable                      | Command to disable                        |
+|:----------------------|:------------------------:|:---------------------------------------|:------------------------------------------|
+| `flatpak libreoffice` | <ul><li>- [x] </li></ul> | `sudo feature add flatpak libreoffice` | `sudo feature remove flatpak libreoffice` |
+| `libreoffice`         | <ul><li>- [ ] </li></ul> | `sudo feature add libreoffice`         | `sudo feature remove libreoffice`         |
+
+### Thunderbird
+
+| Feature               | Enabled by default       | Command to enable                      | Command to disable                        |
+|:----------------------|:------------------------:|:---------------------------------------|:------------------------------------------|
+| `flatpak thunderbird` | <ul><li>- [x] </li></ul> | `sudo feature add flatpak thunderbird` | `sudo feature remove flatpak thunderbird` |
+| `thunderbird`         | <ul><li>- [ ] </li></ul> | `sudo feature add thunderbird`         | `sudo feature remove thunderbird`         |
+
+### Transmission
+
+| Feature                | Enabled by default       | Command to enable                       | Command to disable                         |
+|:-----------------------|:------------------------:|:----------------------------------------|:-------------------------------------------|
+| `flatpak transmission` | <ul><li>- [x] </li></ul> | `sudo feature add flatpak transmission` | `sudo feature remove flatpak transmission` |
+| `transmission`         | <ul><li>- [ ] </li></ul> | `sudo feature add transmission`         | `sudo feature remove transmission`         |
