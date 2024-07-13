@@ -74,6 +74,13 @@ As much as `snap` works really well in embedded environments, its support in des
 
 ### Non-GNOME apps with GNOME ones
 
+#### Wallpapers
+
+| Feature             | Enabled by default       | Command to enable | Command to disable |
+|:--------------------|:------------------------:|:------------------|:-------------------|
+| `gnome-backgrounds` | <ul><li>- [x] </li></ul> | `add`             | `remove`           |
+| `ubuntu-wallpapers` | <ul><li>- [ ] </li></ul> | `add`             | `remove`           |
+
 #### Remote desktop viewer
 
 | Feature             | Enabled by default       | Command to enable | Command to disable |
