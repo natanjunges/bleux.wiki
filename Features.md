@@ -122,6 +122,26 @@ As much as `snap` works really well in embedded environments, its support in des
 
 ### GNOME Shell extensions
 
+| Feature         | Command to enable | Command to disable |
+|:----------------|:------------------|:-------------------|
+| `desktop-icons` | `add`             | `remove`           |
+| `ubuntu-dock`   | `add`             | `remove`           |
+
 ### GNOME recommended apps
 
+| Feature               | Command to enable | Command to disable |
+|:----------------------|:------------------|:-------------------|
+| `gnome-power-manager` | `add`             | `remove`           |
+| `seahorse`            | `add`             | `remove`           |
+
 ### GNOME suggested apps
+
+| Feature           | Command to enable | Command to disable |
+|:------------------|:------------------|:-------------------|
+| `aisleriot`       | `add`             | `remove`           |
+| `branding-ubuntu` | `add`             | `remove`           |
+| `gnome-mahjongg`  | `add`             | `remove`           |
+| `gnome-mines`     | `add`             | `remove`           |
+| `gnome-sudoku`    | `add`             | `remove`           |
+| `gnome-todo`      | `add`             | `remove`           |
+| `shotwell`        | `add`             | `remove`           |
