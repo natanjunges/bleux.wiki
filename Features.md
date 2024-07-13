@@ -11,7 +11,7 @@ The standard `libapt-pkg` frontend experience provided by `apt` can be too low-l
 | `nala`  | <ul><li>- [x] </li></ul> | `sudo feature add nala`   | `sudo feature remove nala` |
 
 ### Sandboxed package format
-As much as `snap` works really well in server environments, its support in desktop environments is average at best. `flatpak`, on the other hand, is focused on providing interoperability across different desktop environments, being supported by the Freedesktop project.
+As much as `snap` works really well in embedded environments, its support in desktop environments is average at best. `flatpak`, on the other hand, is focused on providing the best experience in desktop environments, being supported by the Freedesktop project.
 
 | Feature   | Enabled by default       | Command to enable          | Command to disable            |
 |:----------|:------------------------:|:---------------------------|:------------------------------|
@@ -19,7 +19,7 @@ As much as `snap` works really well in server environments, its support in deskt
 | `snap`    | <ul><li>- [ ] </li></ul> | `sudo feature add snap`    | `sudo feature remove snap`    |
 
 ### Audio/media server
-`pulseaudio` is the general purpose audio server developed by the Freedesktop project. As such, its support is limited in more demanding use cases, such as professional sound producing, where a real-time, low-latency system is required. `pipewire` not only provides better support for those use cases, but it also handles other types of media streams and aims at being more compatible with `flatpak` and `wayland`.
+`pulseaudio` is the general purpose audio server developed by the Freedesktop project. Even though, its support is limited in more demanding use cases, such as professional sound producing, where a real-time, low-latency system is required. `pipewire` not only provides better support for those use cases, but it also handles other types of media streams and aims at being more compatible with `flatpak` and `wayland`.
 
 | Feature      | Enabled by default       | Command to enable             | Command to disable               |
 |:-------------|:------------------------:|:------------------------------|:---------------------------------|
