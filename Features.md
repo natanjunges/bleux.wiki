@@ -110,3 +110,11 @@ As much as `snap` works really well in embedded environments, its support in des
 |:-----------------------|:------------------------:|:----------------------------------------|:-------------------------------------------|
 | `flatpak transmission` | <ul><li>- [x] </li></ul> | `sudo feature add flatpak transmission` | `sudo feature remove flatpak transmission` |
 | `transmission`         | <ul><li>- [ ] </li></ul> | `sudo feature add transmission`         | `sudo feature remove transmission`         |
+
+## Remove
+
+### GNOME Shell extensions
+
+### GNOME recommended apps
+
+### GNOME suggested apps
