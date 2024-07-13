@@ -28,6 +28,41 @@ As much as `snap` works really well in embedded environments, its support in des
 
 ## Replace old GNOME apps with new ones
 
+### Music player
+
+| Feature       | Enabled by default       | Command to enable              | Command to disable                |
+|:--------------|:------------------------:|:-------------------------------|:----------------------------------|
+| `gnome-music` | <ul><li>- [x] </li></ul> | `sudo feature add gnome-music` | `sudo feature remove gnome-music` |
+| `rhythmbox`   | <ul><li>- [ ] </li></ul> | `sudo feature add rhythmbox`   | `sudo feature remove rhythmbox`   |
+
+### Terminal emulator
+
+| Feature          | Enabled by default       | Command to enable                 | Command to disable                   |
+|:-----------------|:------------------------:|:----------------------------------|:-------------------------------------|
+| `gnome-console`  | <ul><li>- [x] </li></ul> | `sudo feature add gnome-console`  | `sudo feature remove gnome-console`  |
+| `gnome-terminal` | <ul><li>- [ ] </li></ul> | `sudo feature add gnome-terminal` | `sudo feature remove gnome-terminal` |
+
+### Text editor
+
+| Feature             | Enabled by default       | Command to enable                    | Command to disable                      |
+|:--------------------|:------------------------:|:-------------------------------------|:----------------------------------------|
+| `gedit`             | <ul><li>- [ ] </li></ul> | `sudo feature add gedit`             | `sudo feature remove gedit`             |
+| `gnome-text-editor` | <ul><li>- [x] </li></ul> | `sudo feature add gnome-text-editor` | `sudo feature remove gnome-text-editor` |
+
+### Image viewer
+
+| Feature         | Enabled by default       | Command to enable                | Command to disable                  |
+|:----------------|:------------------------:|:---------------------------------|:------------------------------------|
+| `eog`           | <ul><li>- [ ] </li></ul> | `sudo feature add eog`           | `sudo feature remove eog`           |
+| `flatpak loupe` | <ul><li>- [x] </li></ul> | `sudo feature add flatpak loupe` | `sudo feature remove flatpak loupe` |
+
+### Camera
+
+| Feature            | Enabled by default       | Command to enable                   | Command to disable                     |
+|:-------------------|:------------------------:|:------------------------------------|:---------------------------------------|
+| `cheese`           | <ul><li>- [ ] </li></ul> | `sudo feature add cheese`           | `sudo feature remove cheese`           |
+| `flatpak snapshot` | <ul><li>- [x] </li></ul> | `sudo feature add flatpak snapshot` | `sudo feature remove flatpak snapshot` |
+
 ## Replace non-GNOME apps with GNOME ones
 
 ## Replace non-GNOME apps with flatpaks
