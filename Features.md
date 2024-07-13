@@ -65,4 +65,18 @@ As much as `snap` works really well in embedded environments, its support in des
 
 ## Replace non-GNOME apps with GNOME ones
 
+### Remote desktop viewer
+
+| Feature             | Enabled by default       | Command to enable                    | Command to disable                      |
+|:--------------------|:------------------------:|:-------------------------------------|:----------------------------------------|
+| `gnome-connections` | <ul><li>- [x] </li></ul> | `sudo feature add gnome-connections` | `sudo feature remove gnome-connections` |
+| `remmina`           | <ul><li>- [ ] </li></ul> | `sudo feature add remmina`           | `sudo feature remove remmina`           |
+
+### Software store
+
+| Feature           | Enabled by default       | Command to enable                  | Command to disable                    |
+|:------------------|:------------------------:|:-----------------------------------|:--------------------------------------|
+| `gnome-software`  | <ul><li>- [x] </li></ul> | `sudo feature add gnome-software`  | `sudo feature remove gnome-software`  |
+| `snap snap-store` | <ul><li>- [ ] </li></ul> | `sudo feature add snap snap-store` | `sudo feature remove snap snap-store` |
+
 ## Replace non-GNOME apps with flatpaks
