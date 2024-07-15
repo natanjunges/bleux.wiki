@@ -1,5 +1,26 @@
 The customizations made to bleUX are abstracted as features, which can be independently enabled/disabled at users' need. The `bleux-features` package contains all scripts to enable/disable them. At install, the system comes with a set of features enabled by default, and the rest are disabled by default.
 
+## Add
+
+### System snapshots
+
+| Feature     | Command to enable | Command to disable |
+|:------------|:------------------|:-------------------|
+| `timeshift` | `add`             | `remove`           |
+
+### Firewall
+
+| Feature | Command to enable | Command to disable |
+|:--------|:------------------|:-------------------|
+| `gufw`  | `add`             | `remove`           |
+| `ufw`   | `enable`          | `disable`          |
+
+### Application caching
+
+| Feature   | Command to enable | Command to disable |
+|:----------|:------------------|:-------------------|
+| `preload` | `add`             | `remove`           |
+
 ## Replace
 
 ### Core technologies
