@@ -1,12 +1,13 @@
 bleUX provides packages and metapackages essential to its proper functioning, helping ensure proper upgrades.
 
 ## Building
+
 ```shell
 cd packages/
 ./build <target>
 ```
 
-The available targets are:
+### Available targets
 
 | Target          | Description                    |
 |-----------------|--------------------------------|
