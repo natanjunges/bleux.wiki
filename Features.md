@@ -1,6 +1,7 @@
 The customizations made to bleUX are abstracted as features, which can be independently enabled/disabled at users' need. The `bleux-features` package contains all scripts to enable/disable them. At install, the system comes with a set of features enabled by default, and the rest are disabled by default.
 
 The main command to manage features is:
+
 ```shell
 feature <subcommand> <feature>
 ```
