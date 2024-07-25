@@ -6,7 +6,7 @@ The main command to manage features is:
 feature <subcommand> <feature>
 ```
 
-## Add
+## Added
 
 ### System snapshots
 
@@ -27,7 +27,7 @@ feature <subcommand> <feature>
 |:----------|:---------------------|:----------------------|
 | `preload` | `add`                | `remove`              |
 
-## Replace
+## Replaced
 
 ### Core technologies
 
@@ -152,7 +152,7 @@ As much as `snap` works really well in embedded environments, its support in des
 | `flatpak transmission` | <ul><li>- [x] </li></ul> | `add`                | `remove`              |
 | `transmission`         | <ul><li>- [ ] </li></ul> | `add`                | `remove`              |
 
-## Remove
+## Removed
 
 ### GNOME Shell extensions
 
