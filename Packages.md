@@ -1,5 +1,14 @@
 bleUX provides packages and metapackages essential to its proper functioning, helping ensure proper upgrades.
 
+The provided packages are:
+
+- `bleux-backgrounds`
+- `bleux-console`
+- `bleux-desktop`
+- [`bleux-features`](Features)
+- [`bleux-repository`](Repository)
+- `bleux-settings`
+
 ## Building
 
 ```shell
