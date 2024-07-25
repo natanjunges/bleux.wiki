@@ -29,4 +29,5 @@ cd repository/
 | packages | Only builds all packages and copy them to the repository |
 | indexes  | Only builds index files                                  |
 
-Then upload the `*.deb` files, `InRelease`, `Packages` and `Packages.xz` to a web server.
+## Publishing
+Upload the `*.deb` files, `InRelease`, `Packages` and `Packages.xz` to a web server.
