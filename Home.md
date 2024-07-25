@@ -1,1 +1,1 @@
-Welcome to the ubuntu wiki!
+Welcome to the bleUX wiki!
