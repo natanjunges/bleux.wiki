@@ -9,7 +9,7 @@ cd packages/
 
 ### Available targets
 
-| Target          | Description                    |
-|-----------------|--------------------------------|
-| all             | Builds all packages            |
-| &lt;package&gt; | Only builds a specific package |
+| Target      | Description                     |
+|-------------|---------------------------------|
+| `all`       | Builds all packages.            |
+| `<package>` | Only builds a specific package. |
