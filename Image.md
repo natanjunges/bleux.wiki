@@ -1,6 +1,7 @@
 bleUX uses Cubic to build its image from the base Ubuntu image.
 
 ## Building
+
 ```shell
 cd image/
 ./build <target>
