@@ -39,6 +39,12 @@ The standard `libapt-pkg` frontend experience provided by `apt` can be too low-l
 | `apt`   | <ul><li>- [ ] </li></ul> | `enable`             | `disable`             |
 | `nala`  | <ul><li>- [x] </li></ul> | `add`                | `remove`              |
 
+##### Extra subcommands for `nala`
+
+| Subcommand | Description                                       |
+|:-----------|:--------------------------------------------------|
+| `fetch`    | Fetches 3 fast mirrors to improve download speed. |
+
 #### Sandboxed package format
 As much as `snap` works really well in embedded environments, its support in desktop environments is average at best. `flatpak`, on the other hand, is focused on providing the best experience in desktop environments, being supported by the Freedesktop project.
 
@@ -46,6 +52,13 @@ As much as `snap` works really well in embedded environments, its support in des
 |:----------|:------------------------:|:---------------------|:----------------------|
 | `flatpak` | <ul><li>- [x] </li></ul> | `add`                | `remove`              |
 | `snap`    | <ul><li>- [ ] </li></ul> | `add`                | `remove`              |
+
+##### Extra subcommands for `flatpak`
+
+| Subcommand      | Description                                                    |
+|:----------------|:---------------------------------------------------------------|
+| `update`        | Update applications or runtimes, including related extensions. |
+| `remove-unused` | Uninstall unused applications or runtimes on the system.       |
 
 #### Audio/media server
 `pulseaudio` is the general purpose audio server developed by the Freedesktop project. Even though, its support is limited in more demanding use cases, such as professional sound producing, where a real-time, low-latency system is required. `pipewire` not only provides better support for those use cases, but it also handles other types of media streams and aims at being more compatible with `flatpak` and `wayland`.
