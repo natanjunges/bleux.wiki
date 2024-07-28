@@ -1,0 +1,1 @@
+bleUX provides the `bleux-settings` package, which contains the default settings used by bleUX.
