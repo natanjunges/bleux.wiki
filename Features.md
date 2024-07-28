@@ -194,3 +194,13 @@ As much as `snap` works really well in embedded environments, its support in des
 | `gnome-sudoku`    | `add`                | `remove`              |
 | `gnome-todo`      | `add`                | `remove`              |
 | `shotwell`        | `add`                | `remove`              |
+
+## Adding a new feature
+To add a new feature, copy the template file and change it as needed:
+
+```shell
+cd packages/bleux-features/features/
+cp feature-template.sh <feature>.sh
+```
+
+Check the `packages/bleux-features/utils.sh` library script out for functions to modularize, simplify and automate feature scripts.
