@@ -70,10 +70,12 @@ As much as `snap` works really well in embedded environments, its support in des
 
 #### Windowing system / display server
 
-| Feature   | Enabled by default       | Subcommand to enable | Subcommand to disable |
-|:----------|:------------------------:|:---------------------|:----------------------|
-| `wayland` | <ul><li>- [x] </li></ul> |                      |                       |
-| `x11`     | <ul><li>- [ ] </li></ul> | `add`                | `remove`              |
+| Feature    | Enabled by default       | Subcommand to enable | Subcommand to disable |
+|:-----------|:------------------------:|:---------------------|:----------------------|
+| `wayland`* | <ul><li>- [x] </li></ul> |                      |                       |
+| `x11`      | <ul><li>- [ ] </li></ul> | `add`                | `remove`              |
+
+\* `wayland` is not an actual feature. It doesn't have any scripts, as it's already enabled by default.
 
 ### Old GNOME apps with new ones
 
