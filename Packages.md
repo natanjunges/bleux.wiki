@@ -17,6 +17,18 @@ This package wraps around the `gnome-backgrounds` package and provides the `ubun
 ### `bleux-console`
 This package wraps around the `gnome-console` package, recommends `nautilus-extension-gnome-console`, provides the `x-terminal-emulator` package and sets `gnome-console` as an `x-terminal-emulator` alternative using the `update-alternatives` command. This is necessary so that `gnome-console` can fully replace `gnome-terminal` feature-wise.
 
+## Adding a package
+To add a package, create a directory with its name, copy the template files into it and change them as needed:
+
+```shell
+cd packages/
+mkdir <package>/
+cp build-template <package>/build
+cp changelog-template <package>/changelog
+cp control-template <package>/control
+cd <package>/
+```
+
 ## Building
 
 ```shell
