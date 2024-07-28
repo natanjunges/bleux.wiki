@@ -4,10 +4,10 @@ The provided packages are:
 
 - [`bleux-backgrounds`](#bleux-backgrounds)
 - [`bleux-console`](#bleux-console)
-- `bleux-desktop`
+- `bleux-desktop`(Desktop)
 - [`bleux-features`](Features)
 - [`bleux-repository`](Repository)
-- `bleux-settings`
+- `bleux-settings`(Settings)
 
 ## Wrapper packages
 
