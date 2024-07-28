@@ -1,0 +1,1 @@
+bleUX provides the `bleux-desktop` metapackage, which depends on all of the packages in the bleUX desktop system.
