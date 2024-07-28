@@ -55,10 +55,10 @@ As much as `snap` works really well in embedded environments, its support in des
 
 ##### Extra subcommands for `flatpak`
 
-| Subcommand      | Description                                                    |
-|:----------------|:---------------------------------------------------------------|
-| `update`        | Update applications or runtimes, including related extensions. |
-| `remove-unused` | Uninstall unused applications or runtimes on the system.       |
+| Subcommand      | Description                                                     |
+|:----------------|:----------------------------------------------------------------|
+| `update`        | Updates applications or runtimes, including related extensions. |
+| `remove-unused` | Uninstalls unused applications or runtimes on the system.       |
 
 #### Audio/media server
 `pulseaudio` is the general purpose audio server developed by the Freedesktop project. Even though, its support is limited in more demanding use cases, such as professional sound producing, where a real-time, low-latency system is required. `pipewire` not only provides better support for those use cases, but it also handles other types of media streams and aims at being more compatible with `flatpak` and `wayland`.
