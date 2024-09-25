@@ -23,11 +23,12 @@ cd repository/
 
 ### Available targets
 
-| Target     | Description                                               |
-|------------|-----------------------------------------------------------|
-| `all`      | Builds all packages and index files.                      |
-| `packages` | Only builds all packages and copy them to the repository. |
-| `indexes`  | Only builds index files.                                  |
+| Target     | Description                                                                                                          |
+|------------|----------------------------------------------------------------------------------------------------------------------|
+| `all`      | Builds all packages and index files.                                                                                 |
+| `packages` | Only builds all packages and copy them to the repository.                                                            |
+| `indexes`  | Only builds index files.                                                                                             |
+| `install`  | Builds packages and index files and install them in a local repository. **This is meant to be used in development**. |
 
 ## Publishing
 Upload the `*.deb` files, `InRelease`, `Packages` and `Packages.xz` to a web server.
