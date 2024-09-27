@@ -171,6 +171,12 @@ As much as `snap` works really well in embedded environments, its support in des
 |:------------------|:---------------------|:----------------------|
 | `shotwell`        | `add`                | `remove`              |
 
+### Snaps
+
+| Feature                 | Subcommand to enable | Subcommand to disable |
+|:------------------------|:---------------------|:----------------------|
+| `snap firmware-updater` | `add`                | `remove`              |
+
 ## Adding a new feature
 To add a new feature, copy the template file and change it as needed:
 
