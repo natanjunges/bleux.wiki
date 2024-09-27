@@ -60,14 +60,6 @@ As much as `snap` works really well in embedded environments, its support in des
 | `update`        | Updates applications or runtimes, including related extensions. |
 | `remove-unused` | Uninstalls unused applications or runtimes on the system.       |
 
-#### Audio/media server
-`pulseaudio` is the general purpose audio server developed by the Freedesktop project. Even though, its support is limited in more demanding use cases, such as professional sound producing, where a real-time, low-latency system is required. `pipewire` not only provides better support for those use cases, but it also handles other types of media streams and aims at being more compatible with `flatpak` and `wayland`.
-
-| Feature      | Enabled by default       | Subcommand to enable | Subcommand to disable |
-|:-------------|:------------------------:|:---------------------|:----------------------|
-| `pipewire`   | <ul><li>- [x] </li></ul> | `add`                | `remove`              |
-| `pulseaudio` | <ul><li>- [ ] </li></ul> | `add`                | `remove`              |
-
 #### Windowing system/display server
 
 | Feature   | Enabled by default       | Subcommand to enable | Subcommand to disable |
@@ -97,26 +89,12 @@ As much as `snap` works really well in embedded environments, its support in des
 | `gnome-console`  | <ul><li>- [x] </li></ul> | `add`                | `remove`              |
 | `gnome-terminal` | <ul><li>- [ ] </li></ul> | `add`                | `remove`              |
 
-#### Text editor
-
-| Feature             | Enabled by default       | Subcommand to enable | Subcommand to disable |
-|:--------------------|:------------------------:|:---------------------|:----------------------|
-| `gedit`             | <ul><li>- [ ] </li></ul> | `add`                | `remove`              |
-| `gnome-text-editor` | <ul><li>- [x] </li></ul> | `add`                | `remove`              |
-
 #### Image viewer
 
-| Feature         | Enabled by default       | Subcommand to enable | Subcommand to disable |
-|:----------------|:------------------------:|:---------------------|:----------------------|
-| `eog`           | <ul><li>- [ ] </li></ul> | `add`                | `remove`              |
-| `flatpak loupe` | <ul><li>- [x] </li></ul> | `add`                | `remove`              |
-
-#### Camera
-
-| Feature            | Enabled by default       | Subcommand to enable | Subcommand to disable |
-|:-------------------|:------------------------:|:---------------------|:----------------------|
-| `cheese`           | <ul><li>- [ ] </li></ul> | `add`                | `remove`              |
-| `flatpak snapshot` | <ul><li>- [x] </li></ul> | `add`                | `remove`              |
+| Feature | Enabled by default       | Subcommand to enable | Subcommand to disable |
+|:--------|:------------------------:|:---------------------|:----------------------|
+| `eog`   | <ul><li>- [ ] </li></ul> | `add`                | `remove`              |
+| `loupe` | <ul><li>- [x] </li></ul> | `add`                | `remove`              |
 
 ### Non-GNOME apps with GNOME ones
 
@@ -162,7 +140,7 @@ As much as `snap` works really well in embedded environments, its support in des
 | Feature               | Enabled by default       | Subcommand to enable | Subcommand to disable |
 |:----------------------|:------------------------:|:---------------------|:----------------------|
 | `flatpak thunderbird` | <ul><li>- [x] </li></ul> | `add`                | `remove`              |
-| `thunderbird`         | <ul><li>- [ ] </li></ul> | `add`                | `remove`              |
+| `snap thunderbird`    | <ul><li>- [ ] </li></ul> | `add`                | `remove`              |
 
 #### Transmission
 
@@ -191,12 +169,6 @@ As much as `snap` works really well in embedded environments, its support in des
 
 | Feature           | Subcommand to enable | Subcommand to disable |
 |:------------------|:---------------------|:----------------------|
-| `aisleriot`       | `add`                | `remove`              |
-| `branding-ubuntu` | `add`                | `remove`              |
-| `gnome-mahjongg`  | `add`                | `remove`              |
-| `gnome-mines`     | `add`                | `remove`              |
-| `gnome-sudoku`    | `add`                | `remove`              |
-| `gnome-todo`      | `add`                | `remove`              |
 | `shotwell`        | `add`                | `remove`              |
 
 ## Adding a new feature
